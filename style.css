@@ -58,3 +58,15 @@ form input, form select, form button {
     margin: 5px;
     padding: 8px;
 }
+
+@media (min-width: 600px){
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px){
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+} 
